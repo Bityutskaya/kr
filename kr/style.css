@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    margin-top: auto;
+    width: 100%;
+    text-align: center; 
+    padding: 20px 0;
+}
+nav a {
+    margin-right: 20px; 
+    text-decoration: none;
+    color: inherit; 
+}
+button{
+    border-radius: 99em;
+    cursor: pointer;
+}
+.white_btn{
+    background-color: #ffffff;
+    border: 2px solid #ff8800;
+    color: #ff8800; 
+}
+.orange_btn{
+    background-color: #ff8800;
+    border: 2px solid #ff8800;
+    color: #ffffff;   
+}
+
+.first_div{
+    width: 100%;               
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.ring_but{
+    width: 200px;
+    height: 50px;
+}
+
+.application_btn{
+    width: 200px;
+    height: 50px;
+}
+
+.second_div{
+    width: 100%;                
+    height: 800px;
+    background-image: url('garden.jpeg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    flex-direction: column;
+}
+
+.ring_div{
+    margin-right: 250px;
+    display: flex;
+    align-items: center;
+}
+
+.third_div{
+    width: 100%;                
+    height: 300px;
+    background-color: #a3ce41;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    align-items: center;
+    color: white;
+}
+
+.service-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.service-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.service-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+hr {
+    margin-bottom: 20px;
+}
+
+.fourth_div{
+     width: 100%; 
+     height: 500px;
+     background-color: #e0e0e0;
+}
+
+.fourth_div {
+    display: flex;          
+    gap: 20px;             
+    justify-content: center;     
+    margin: 50px auto;      
+    padding: 0 20px;        
+}
+
+
